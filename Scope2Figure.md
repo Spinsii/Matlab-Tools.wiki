@@ -2,7 +2,8 @@
 
 Recolors your saved figure from the Simulink scope-block to a layout used in acadamic papers.
 
-From:
-![start-image](images/start.svg)
-To:
-![end-image](images/end.svg)
+From:<br>
+![start-image](https://github.com/Spinsii/Matlab-Tools/blob/c68b5aed017511a85e251ef093d55be5a3cafab7/images/scope2figure/start.svg)
+<br>
+To:<br>
+![end-image](https://github.com/Spinsii/Matlab-Tools/blob/c68b5aed017511a85e251ef093d55be5a3cafab7/images/scope2figure/end.svg)
