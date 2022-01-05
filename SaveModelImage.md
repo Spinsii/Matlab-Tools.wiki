@@ -1,0 +1,1 @@
+creates a screenshot of the Simulink-Model
