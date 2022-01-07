@@ -1,9 +1,8 @@
-Recolors your saved figure from the Simulink scope-block to a layout used in acadamic papers.<br>
-Can be also used to create a uniform look of figures.
+Recolors your saved figure to a layout used in acadamic papers.<br>
 
 ### Usage
 
-`function scope2figure(fig_path)`<br>
+`function uniFig(fig_path)`<br>
 > fig_path: is the path of the figure
 
 ### Example
