@@ -1,4 +1,4 @@
-Recolors your saved figure to a layout used in acadamic papers.<br>
+(WIP) Recolors your saved figure to a layout used in acadamic papers.<br>
 
 ### Usage
 
